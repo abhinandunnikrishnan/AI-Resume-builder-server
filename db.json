@@ -1,0 +1,165 @@
+{
+  "resumes": [
+    {
+      "fullName": "abhinand",
+      "location": "kannur",
+      "job": "Full Stack Developer",
+      "email": "abhinandunnikrishnan145@gmail.com",
+      "phone": "9947409747",
+      "linkedin": "linked in",
+      "github": "git hub",
+      "degree": "btech",
+      "college": "ceal",
+      "year": "2026",
+      "skills": [
+        "JavaScript",
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "HTML",
+        "CSS",
+        "REST APIs",
+        "Git",
+        "Deployment",
+        "devops"
+      ],
+      "summary": "Full stack developer with hands-on experience in developing end-to-end web applications using both frontend and backend technologies. Adept at building scalable systems and delivering high-quality solutions.",
+      "id": "ieJ2xUA1UQA"
+    },
+    {
+      "fullName": "abhinand",
+      "location": "knr",
+      "job": "Full Stack Developer",
+      "email": "abhinandunnikrishnan145@gmail.com",
+      "phone": "1234567",
+      "linkedin": "wsedrfd",
+      "github": "wasedf",
+      "degree": "efsdv",
+      "college": "sdvxc",
+      "year": "2026",
+      "skills": [
+        "JavaScript",
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "HTML",
+        "CSS",
+        "REST APIs",
+        "Git",
+        "Deployment"
+      ],
+      "summary": "Full stack developer with hands-on experience in developing end-to-end web applications using both frontend and backend technologies. Adept at building scalable systems and delivering high-quality solutions.",
+      "id": "BiNqcLpvZwI"
+    },
+    {
+      "fullName": "afcgvhb",
+      "location": "kannur",
+      "job": "Full Stack Developer",
+      "email": "abhinandunnikrishnan145@gmail.com",
+      "phone": "2345678",
+      "linkedin": "tybuhj",
+      "github": "tygvbh",
+      "degree": "gvbh",
+      "college": "tyghbj",
+      "year": "2026",
+      "skills": [
+        "JavaScript",
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "HTML",
+        "CSS",
+        "REST APIs",
+        "Git",
+        "Deployment"
+      ],
+      "summary": "Full stack developer with hands-on experience in developing end-to-end web applications using both frontend and backend technologies. Adept at building scalable systems and delivering high-quality solutions.",
+      "id": "T85ubV_AVBU"
+    },
+    {
+      "fullName": "max",
+      "location": "mumbai",
+      "job": "DevOps Engineer",
+      "email": "gmail",
+      "phone": "2345678",
+      "linkedin": "sdfvbn",
+      "github": "dfgbn",
+      "degree": "efsdv",
+      "college": "sdvxc",
+      "year": "4567",
+      "skills": [
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "AWS",
+        "Linux",
+        "Jenkins",
+        "Terraform",
+        "Git",
+        "Monitoring",
+        "Infrastructure as Code"
+      ],
+      "summary": "DevOps engineer experienced in automating deployment pipelines, managing cloud infrastructure, and improving software delivery processes through CI/CD practices.",
+      "id": "RLCFXmvJKVo"
+    },
+    {
+      "fullName": "max miller",
+      "location": "delhi",
+      "job": "Data Analyst",
+      "email": "maxmiller@gmail.com",
+      "phone": "123456789",
+      "linkedin": "link",
+      "github": "git",
+      "degree": "bca",
+      "college": "mg",
+      "year": "2026",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Python",
+        "Data Visualization",
+        "Power BI",
+        "Tableau",
+        "Data Cleaning",
+        "Statistical Analysis",
+        "Pandas",
+        "NumPy"
+      ],
+      "summary": "Detail-oriented data analyst skilled in collecting, analyzing, and interpreting complex datasets to support business decisions. Experienced in data visualization and reporting tools.",
+      "id": "HwtGWyJbW_o"
+    }
+  ],
+  "downloads": [
+    {
+      "timestamp": "function toLocaleDateString() { [native code] }, function toLocaleTimeString() { [native code] }",
+      "resumeImg": "https://res.cloudinary.com/zwtx9uxu/image/upload/v1786886142/gg4levunkcod9s10yrzc.png",
+      "resumeId": "ieJ2xUA1UQA",
+      "jobRole": "Full Stack Developer",
+      "id": "fcSwCGi6i-E"
+    },
+    {
+      "timestamp": "function toLocaleDateString() { [native code] }, function toLocaleTimeString() { [native code] }",
+      "resumeImg": "https://res.cloudinary.com/zwtx9uxu/image/upload/v1786886246/s5719mp7gihyq438u84x.png",
+      "resumeId": "T85ubV_AVBU",
+      "jobRole": "Full Stack Developer",
+      "id": "O9va5INLG5E"
+    },
+    {
+      "timestamp": "function toLocaleDateString() { [native code] }, function toLocaleTimeString() { [native code] }",
+      "resumeImg": "https://res.cloudinary.com/zwtx9uxu/image/upload/v1786886254/emunlavphg8iwhctkbm3.png",
+      "resumeId": "RLCFXmvJKVo",
+      "jobRole": "DevOps Engineer",
+      "id": "hMcJYohQF0M"
+    },
+    {
+      "timestamp": "function toLocaleDateString() { [native code] }, function toLocaleTimeString() { [native code] }",
+      "resumeImg": "https://res.cloudinary.com/zwtx9uxu/image/upload/v1786886262/z1egikgyvqsjkfqd0faj.png",
+      "resumeId": "HwtGWyJbW_o",
+      "jobRole": "Data Analyst",
+      "id": "eCor3RHCHm4"
+    }
+  ]
+}
